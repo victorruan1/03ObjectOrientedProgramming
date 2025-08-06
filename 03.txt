@@ -1,0 +1,64 @@
+1. What are the six combinations of access modifier keywords and what do they do? 
+Answer: The six combinations of access modifier keywords in C# are:
+   - public: Accessible from anywhere.
+   - private: Accessible only within the containing class.
+   - protected: Accessible within the containing class and by derived classes.
+   - internal: Accessible within the same assembly, but not from another assembly.
+   - protected internal: Accessible within the same assembly or from derived classes in other assemblies.
+   - private protected: Accessible within the same class or derived classes in the same assembly.
+2. What is the difference between the static, const, and readonly keywords when applied to
+a type member?
+Answer: 
+   - static: Indicates that the member belongs to the class itself rather than to a specific instance. It is shared across all instances; initialized once.
+   - const: Indicates that the member is a compile-time constant and cannot be changed after it is defined.
+   - readonly: Indicates that the member can only be assigned during declaration or in a constructor, and cannot be modified thereafter.
+3. What does a constructor do?
+Answer: A constructor is a special method that is called when an instance of a class is created. It initializes the object and can take parameters to set initial values for the object's fields or properties.
+4. Why is the partial keyword useful?
+Answer: The partial keyword allows a class, struct, or interface to be split across multiple files. This is useful for organizing large classes, which makes it easier to manage the codebase.
+5. What is a tuple?
+Answer: A tuple is a data structure that can group multiple values together into a single object.
+6. What does the C# record keyword do?
+Answer: The record keyword in C# helps you easily create classes or structs that are mainly used to store data, with some special features built-in. It is immutable by default, meaning that once created, the data cannot be changed. Records also provide value-based equality, meaning two records with the same data are considered equal even if they are different instances. You can also define a record with less code than a regular class, making it easier to work with data models. 
+7. What does overloading and overriding mean?
+Answer: 
+   - Overloading refers to defining multiple methods with the same name but different parameters within the same class. It allows methods to perform similar functions with different inputs.
+   - Overriding replaces a base class method with a new implementation using override.
+8. What is the difference between a field and a property?
+Answer: A field is a variable that is declared directly in a class or struct, while a property is a member that provides a way to read, write, or compute the value of a private field. Properties can include logic for getting and setting values, while fields cannot.
+9. How do you make a method parameter optional?
+Answer: You can make a method parameter optional by providing a default value for it in the method signature. This way, if the caller does not provide a value for that parameter, the default value will be used.
+10. What is an interface and how is it different from abstract class?
+Answer: An interface defines only method/property signatures, no implementation. An abstract class, on the other hand, can provide some implementation while still requiring derived classes to implement specific members.
+11. What accessibility level are members of an interface?
+Answer: Members of an interface are public and cannot have any other accessibility modifiers.
+12. True/False. Polymorphism allows derived classes to provide different implementations
+of the same method.
+True
+13. True/False. The override keyword is used to indicate that a method in a derived class is
+providing its own implementation of a method.
+True
+14. True/False. The new keyword is used to indicate that a method in a derived class is
+providing its own implementation of a method.
+True
+15. True/False. Abstract methods can be used in a normal (non-abstract) class. 
+False
+16. True/False. Normal (non-abstract) methods can be used in an abstract class. 
+True
+17. True/False. Derived classes can override methods that were virtual in the base class. 
+True
+18. True/False. Derived classes can override methods that were abstract in the base class. 
+True
+19. True/False. In a derived class, you can override a method that was neither virtual nor abstract in the
+base class.
+False
+20. True/False. A class that implements an interface does not have to provide an
+implementation for all of the members of the interface.
+False
+21. True/False. A class that implements an interface is allowed to have other members that
+aren’t defined in the interface.
+True
+22. True/False. A class can have more than one base class.
+False
+23. True/False. A class can implement more than one interface.
+True
